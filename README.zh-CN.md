@@ -164,7 +164,7 @@ Claude Fable 5.2 在 2026-11-09 发布。发布后几天里，X 上出现了大�
 <a href="https://op7418.github.io/guizang-game-skill/"><img src="assets/gifs/131.gif" width="100%" alt="雾锁山门 3D 动作游戏"></a><br>
 <b><a href="https://op7418.github.io/guizang-game-skill/">雾锁山门 3D 动作游戏</a></b><br>
 <sub>🆕 · <a href="https://x.com/op7418">@op7418</a> · ♥ 1.0k · <a href="https://x.com/op7418/status/2120694045299327187">▶ 视频</a></sub><br>
-<sub>一个下午、45 亿 token；模型、场景、动作都是它做的，全部装在一个 30MB 的 HTML 里</sub>
+<sub>作者记录约 6 小时、4.5 亿 token（含部分 Opus 5.5 测试）；角色模型用 Tripo 从设定图生成，另有约 33 MB 的离线单 HTML 版。</sub>
 </td>
 </tr>
 <tr>

@@ -164,7 +164,7 @@ The six most-liked live works.
 <a href="https://op7418.github.io/guizang-game-skill/"><img src="assets/gifs/131.gif" width="100%" alt="Mist-Locked Mountain Gate — 3D action game"></a><br>
 <b><a href="https://op7418.github.io/guizang-game-skill/">Mist-Locked Mountain Gate — 3D action game</a></b><br>
 <sub>🆕 · <a href="https://x.com/op7418">@op7418</a> · ♥ 1.0k · <a href="https://x.com/op7418/status/2120694045299327187">▶ Video</a></sub><br>
-<sub>One afternoon, 4.5 billion tokens. Models, scenes and moves all by Fable, packed into a single 30 MB HTML file.</sub>
+<sub>The creator reports about 6 hours and 450 million tokens, including some Opus 5.5 tests. Character models were made with Tripo from concept images. The offline single-file HTML build is about 33 MB.</sub>
 </td>
 </tr>
 <tr>
